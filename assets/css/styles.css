@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Osumare Real Estate Landing Page — Custom Styles & Accessibility Helpers
+   ========================================================================== */
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Cross-browser backdrop blur for sticky header & modal overlays */
+.header-glass {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Progressive scroll-reveal transitions */
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s cubic-bezier(0.2, 0, 0, 1),
+              transform 0.55s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.js-ready .reveal-section:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+/* Smooth accordion panel reveal */
+details.faq-item[open] .faq-body {
+  animation: faqSlideDown 0.25s ease-out;
+}
+
+@keyframes faqSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Testimonial card switch transition */
+.testimonial-fade {
+  transition: opacity 0.22s ease-in-out, transform 0.22s ease-in-out;
+}
+
+.testimonial-fade.is-switching {
+  opacity: 0.25;
+  transform: translateY(4px);
+}
+
+/* Active scroll-spy navigation link */
+.nav-link[aria-current="true"] {
+  color: #0058BF;
+  font-weight: 600;
+}
+
+/* Respect user reduced-motion preference (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .js-ready .reveal-section:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-section,
+  details.faq-item[open] .faq-body,
+  .testimonial-fade {
+    animation: none !important;
+    transition: none !important;
+  }
+}
