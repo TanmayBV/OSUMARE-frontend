@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osumare — Real Estate Digital Marketing Expertise</title>
+  <meta name="description" content="Elevate Real Estate Success with Osumare's Digital Expertise. Tailored solutions for thriving in the digital real estate landscape.">
+
+  <!-- Fonts & Iconography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind Play CDN & Theme Tokens -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Deferred Data & Interactive Scripts -->
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-sky selection:text-light-primary">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-light-primary focus:px-5 focus:py-2.5 focus:text-light-on-primary focus:font-label focus:text-label-lg focus:shadow-lg">
+    Skip to main content
+  </a>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header id="site-header" class="sticky top-0 z-30 bg-light-surface/90 header-glass border-b border-light-surface-container transition-shadow duration-state-change">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-3 flex items-center justify-between gap-4">
+        <a href="#top" class="inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm shrink-0" aria-label="Osumare Home">
+          <img src="assets/images/osumare-logo.png" alt="Osumare — Converge, Collaborate &amp; Change" width="370" height="190" class="h-10 md:h-12 w-auto object-contain" loading="eager">
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+          <a href="#about" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">About</a>
+          <a href="#services" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Services</a>
+          <a href="#insights" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Insights</a>
+          <a href="#expertise" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Expertise</a>
+          <a href="#work" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Testimonials</a>
+          <a href="#faq" class="nav-link font-label text-body-sm font-medium text-light-on-surface-variant hover:text-light-primary transition-colors py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-light-on-surface bg-light-surface px-5 sm:px-6 py-2 text-light-on-surface font-label text-body-sm sm:text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-surface-container hover:border-light-primary hover:text-light-primary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span>Contact us</span>
+          </a>
+          <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-surface-container-high bg-light-surface text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined" id="mobile-menu-icon" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden lg:hidden border-t border-light-surface-container bg-light-surface px-6 py-4">
+        <ul class="flex flex-col gap-2">
+          <li><a href="#about" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">About</a></li>
+          <li><a href="#services" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Services</a></li>
+          <li><a href="#insights" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Insights</a></li>
+          <li><a href="#expertise" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Expertise</a></li>
+          <li><a href="#work" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Testimonials</a></li>
+          <li><a href="#faq" class="mobile-nav-link block rounded-md px-3 py-2.5 font-label text-body-md font-medium text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Scroll Progress Bar -->
+      <div class="h-0.5 w-full bg-transparent overflow-hidden" aria-hidden="true">
+        <div id="scroll-progress" class="h-full w-0 bg-light-primary transition-[width] duration-75 ease-out"></div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-brand-sky/50 via-light-surface to-light-surface pt-14 md:pt-24 pb-16 md:pb-24">
+        <div class="max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center gap-6">
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance max-w-4xl">
+            Elevate <span class="text-light-primary">Real Estate Success</span> with Osumare&#39;s Digital Expertise
+          </h1>
+          <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty max-w-2xl">
+            Tailored Solutions for Thriving in the Digital Real Estate Landscape
+          </p>
+          <div class="pt-2">
+            <a href="#contact" class="cta-get-started inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-12 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span>Get started</span>
+            </a>
+          </div>
+          <div class="w-full max-w-3xl pt-6">
+            <img src="assets/images/hero-real-estate-marketing.png" alt="Modern home with a hanging sign reading We Need Marketing" width="1600" height="1093" class="w-full h-auto object-contain mx-auto" loading="eager" fetchpriority="high">
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Real Estate-Focused Digital Mastery -->
+      <section id="about" class="reveal-section py-16 md:py-24 bg-light-surface scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-12 md:gap-16">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-center text-balance">
+            Real Estate-Focused Digital Mastery
+          </h2>
+          <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16">
+            <div class="flex justify-center">
+              <img src="assets/images/digital-mastery.png" alt="Digital marketing strategist elevating a rising real estate growth arrow" width="1050" height="820" class="w-full max-w-lg h-auto object-contain" loading="lazy" decoding="async">
+            </div>
+            <div class="flex flex-col items-start gap-6">
+              <h3 class="font-headline text-headline-md text-light-on-surface text-balance">
+                Unlock the Potential of Digital Real Estate Excellence
+              </h3>
+              <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+                At Osumare, we understand that the real estate landscape demands a digital presence that aligns with the intricacies of property marketing. Our range of specialized services is meticulously designed to catapult your brand&#39;s success in the ever-evolving digital property market.
+              </p>
+              <a href="#contact" class="cta-get-started inline-flex items-center justify-center rounded-full bg-light-primary px-10 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span>Get started</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Our Service Offerings -->
+      <section id="services" class="reveal-section py-16 md:py-24 bg-light-surface-container-low scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-center gap-10">
+          <div class="text-center flex flex-col gap-3 max-w-3xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Our Service Offerings
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Strategies that Drive Property Market Excellence
+            </p>
+          </div>
+
+          <!-- Interactive Service Filter Pills -->
+          <div class="flex flex-wrap items-center justify-center gap-2.5" role="group" aria-label="Filter service offerings">
+            <button type="button" data-service-filter="all" aria-pressed="true" class="service-filter-btn rounded-full px-5 py-2 font-label text-body-sm font-semibold transition-all duration-state-change bg-light-primary text-light-on-primary shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              All Services (8)
+            </button>
+            <button type="button" data-service-filter="growth" aria-pressed="false" class="service-filter-btn rounded-full px-5 py-2 font-label text-body-sm font-semibold transition-all duration-state-change bg-light-surface text-light-on-surface-variant border border-light-surface-container-high hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              Growth &amp; Ads
+            </button>
+            <button type="button" data-service-filter="content" aria-pressed="false" class="service-filter-btn rounded-full px-5 py-2 font-label text-body-sm font-semibold transition-all duration-state-change bg-light-surface text-light-on-surface-variant border border-light-surface-container-high hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              Content &amp; Social
+            </button>
+            <button type="button" data-service-filter="web" aria-pressed="false" class="service-filter-btn rounded-full px-5 py-2 font-label text-body-sm font-semibold transition-all duration-state-change bg-light-surface text-light-on-surface-variant border border-light-surface-container-high hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              Web &amp; Analytics
+            </button>
+          </div>
+          <p id="service-filter-status" class="sr-only" aria-live="polite">Showing all 8 service offerings.</p>
+
+          <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch w-full">
+            <!-- Card 1 -->
+            <article data-service-category="growth" data-service-id="seo" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">bar_chart</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Automotive SEO</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Drive Your Success with Automotive SEO: Ignite Online Visibility and Outrace the Competition. Accelerate Your Business Growth Today</p>
+              </div>
+              <button type="button" data-open-service="seo" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-service-category="growth" data-service-id="ppc" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">ads_click</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">PPC Precision</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Maximize visibility and drive quality traffic with meticulously targeted Pay-Per-Click campaigns.</p>
+              </div>
+              <button type="button" data-open-service="ppc" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-service-category="content" data-service-id="social" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">share</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Social Acceleration</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Engage and influence your audience across social media platforms, amplifying your brand&#39;s presence and connection.</p>
+              </div>
+              <button type="button" data-open-service="social" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-service-category="content" data-service-id="content" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">menu_book</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Content Excellence</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Craft compelling, automotive-specific content that resonates with enthusiasts and drives engagement.</p>
+              </div>
+              <button type="button" data-open-service="content" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 5 -->
+            <article data-service-category="web" data-service-id="web" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">web</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Web Design</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Transform visitors into customers with high-performance websites designed for seamless user experiences and increased conversions.</p>
+              </div>
+              <button type="button" data-open-service="web" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 6 -->
+            <article data-service-category="web" data-service-id="data" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">trending_up</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Data-Driven Insights</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Leverage data to refine your strategies, making informed decisions that drive revenue growth.</p>
+              </div>
+              <button type="button" data-open-service="data" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 7 -->
+            <article data-service-category="growth" data-service-id="endtoend" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">psychology</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">End-to-End Solutions</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">From initial awareness to post-purchase loyalty, we offer full-funnel solutions that guide customers through every step of their journey.</p>
+              </div>
+              <button type="button" data-open-service="endtoend" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+
+            <!-- Card 8 -->
+            <article data-service-category="content" data-service-id="video" class="service-card group flex flex-col items-center text-center rounded-md bg-light-surface-container-lowest p-6 shadow-md border border-transparent gap-3 h-full transition-all duration-state-change hover:-translate-y-1 hover:shadow-lg hover:border-light-primary/30">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors group-hover:bg-light-primary group-hover:text-light-on-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">movie</span>
+              </div>
+              <header>
+                <h3 class="font-body text-title-md text-light-on-surface">Video marketing</h3>
+              </header>
+              <div class="flex-1">
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Unleash the Power of Video Marketing: Captivate, Engage, and Elevate Your Brand with Compelling Visual Stories.</p>
+              </div>
+              <button type="button" data-open-service="video" class="mt-2 inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+                <span>View deliverables</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </article>
+          </div>
+
+          <a href="#contact" class="cta-get-started inline-flex items-center justify-center rounded-full bg-light-primary px-12 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span>Get started</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Navigating Real Estate's Digital Landscape -->
+      <section id="insights" class="reveal-section py-16 md:py-24 bg-light-surface scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-12">
+          <div class="text-center flex flex-col gap-3 max-w-3xl mx-auto">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Navigating Real Estate&#39;s Digital Landscape
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Insights for Real Estate Marketing Advantage
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
+            <div class="lg:col-span-5 flex flex-col gap-4 lg:-mr-12 z-10" role="tablist" aria-label="Digital landscape insights">
+              <button type="button" role="tab" aria-selected="true" data-insight-key="trends" class="insight-tab w-full text-left flex items-center gap-4 rounded-lg border-2 border-light-primary bg-light-surface-container-lowest p-6 shadow-md transition-all duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <div class="insight-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">auto_awesome</span>
+                </div>
+                <div class="flex flex-col gap-1 flex-1">
+                  <h3 class="font-body text-title-md text-light-on-surface">Market Trends Analysis</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Predictive insights to guide real estate strategies.</p>
+                </div>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-insight-key="persona" class="insight-tab w-full text-left flex items-center gap-4 rounded-lg border border-light-surface-container-high bg-light-surface-container-lowest p-6 shadow-sm transition-all duration-state-change hover:border-light-primary/50 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <div class="insight-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors">
+                  <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">bolt</span>
+                </div>
+                <div class="flex flex-col gap-1 flex-1">
+                  <h3 class="font-body text-title-md text-light-on-surface">Targeted Buyer Persona</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Understand and connect with your ideal property buyers.</p>
+                </div>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-insight-key="competitor" class="insight-tab w-full text-left flex items-center gap-4 rounded-lg border border-light-surface-container-high bg-light-surface-container-lowest p-6 shadow-sm transition-all duration-state-change hover:border-light-primary/50 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <div class="insight-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors">
+                  <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">verified_user</span>
+                </div>
+                <div class="flex flex-col gap-1 flex-1">
+                  <h3 class="font-body text-title-md text-light-on-surface">Competitor Insights</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Stand out in the property market with informed strategies.</p>
+                </div>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-insight-key="visual" class="insight-tab w-full text-left flex items-center gap-4 rounded-lg border border-light-surface-container-high bg-light-surface-container-lowest p-6 shadow-sm transition-all duration-state-change hover:border-light-primary/50 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <div class="insight-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary transition-colors">
+                  <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">pageview</span>
+                </div>
+                <div class="flex flex-col gap-1 flex-1">
+                  <h3 class="font-body text-title-md text-light-on-surface">Visual Content Appeal</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Captivate buyers with appealing visuals and immersive experiences.</p>
+                </div>
+              </button>
+            </div>
+
+            <div class="lg:col-span-7 bg-light-surface-container-low rounded-xl p-6 md:p-10 flex flex-col items-center gap-6">
+              <img src="assets/images/digital-landscape-expert.png" alt="Marketing strategist standing beside a board reading We Are Expert" width="1380" height="1480" class="w-full max-w-xl h-auto object-contain" loading="lazy" decoding="async">
+              <div id="insight-detail-panel" role="tabpanel" aria-live="polite" class="w-full rounded-lg bg-light-surface-container-lowest border border-light-surface-container-high p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span id="insight-badge" class="inline-flex items-center rounded-full bg-brand-sky px-3 py-0.5 font-label text-label-sm text-light-primary">+38% Forecast Accuracy</span>
+                    <h4 id="insight-title" class="font-body text-title-md text-light-on-surface">Market Trends Analysis</h4>
+                  </div>
+                  <p id="insight-desc" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Track hyper-local buyer search demand, seasonal pricing shifts, and neighborhood inventory cycles before allocating ad spend.</p>
+                </div>
+                <a href="#contact" id="insight-cta" data-prefill-service="Data-Driven Insights" class="cta-prefill shrink-0 inline-flex items-center justify-center rounded-full border border-light-primary px-5 py-2 font-label text-body-sm font-semibold text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  Apply insight
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Driving Property Inquiries to Conversions (Split) -->
+      <section class="reveal-section py-16 md:py-24 bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-12">
+          <div class="text-center flex flex-col gap-3 max-w-3xl mx-auto">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Driving Property Inquiries to Conversions
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Streamlined Strategies for Real Estate Success
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16">
+            <div class="flex justify-center">
+              <img src="assets/images/property-inquiries.png" alt="Illustration of a house inspected through a magnifying glass" width="990" height="710" class="w-full max-w-md h-auto object-contain" loading="lazy" decoding="async">
+            </div>
+            <div class="flex flex-col items-start gap-6">
+              <h3 class="font-headline text-headline-md text-light-on-surface text-balance">
+                Optimized Path to Property Purchase
+              </h3>
+              <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+                In the dynamic realm of real estate, the journey from a property inquiry to a successful conversion demands a well-crafted approach. At Osumare, we specialize in guiding potential buyers through this journey seamlessly, maximizing inquiries-turned-conversions with expert strategies.
+              </p>
+              <a href="#contact" class="cta-get-started inline-flex items-center justify-center rounded-full bg-light-primary px-10 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span>Get started</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Driving Property Inquiries to Conversions (2x2 Grid) -->
+      <section class="reveal-section py-16 md:py-24 bg-light-surface">
+        <div class="max-w-6xl mx-auto px-6 md:px-12 flex flex-col gap-12">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-center text-balance">
+            Driving Property Inquiries to Conversions
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/cta-optimization.png" alt="Call-to-Action Optimization icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Call-to-Action Optimization</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Our carefully crafted CTAs guide potential buyers through the property journey, enhancing engagement and conversion rates.
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/landing-page-efficiency.png" alt="Landing Page Efficiency icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Landing Page Efficiency</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Tailored landing pages are designed for maximum property lead conversion. They provide seamless user experiences and clear pathways for inquiry submission.
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/social-proof-utilization.png" alt="Social Proof Utilization icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Social Proof Utilization</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Leverage the power of testimonials and success stories from satisfied buyers to build trust and credibility, encouraging hesitant prospects to take action
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/mobile-friendly-experience.png" alt="Mobile-Friendly Experience icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Mobile-Friendly Experience</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                With a responsive design approach, our strategies ensure a seamless browsing experience across all devices. This responsiveness enhances engagement and conversions by accommodating the preferences of on-the-go property seekers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Our Expertise in Action (2x2 Grid) -->
+      <section id="expertise" class="reveal-section py-16 md:py-24 bg-light-surface scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6 md:px-12 flex flex-col gap-12">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-center text-balance">
+            Our Expertise in Action
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/effective-ctas.png" alt="Effective CTAs icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Effective CTAs</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                See how our strategic CTAs drove a significant increase in property inquiries and accelerated sales for a real estate agency.
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/conversion-landing-pages.png" alt="Conversion-Optimized Landing Pages icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Conversion-Optimized Landing Pages</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Explore a case study where our landing page optimization increased property lead conversion rates by 30%
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/trust-building.png" alt="Trust Building with Social Proof icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Trust Building with Social Proof</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Discover how leveraging client testimonials boosted buyer confidence, leading to higher conversion rates for a property development project
+              </p>
+            </div>
+            <div class="flex flex-col items-center text-center gap-4 rounded-xl p-6 transition-all duration-state-change hover:bg-light-surface-container-low hover:shadow-sm">
+              <img src="assets/images/mobile-first-success.png" alt="Mobile-First Success icon" class="h-28 w-28 object-contain" width="112" height="112" loading="lazy" decoding="async">
+              <h3 class="font-title text-title-lg text-light-on-surface">Mobile-First Success:</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md">
+                Learn how our mobile-responsive design approach resulted in a 25% increase in inquiries from mobile users for a real estate agency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Your Peace of Mind -->
+      <section class="reveal-section py-20 md:py-28 bg-gradient-to-r from-brand-sky/70 via-light-surface to-brand-peach/70">
+        <div class="max-w-3xl mx-auto px-6 md:px-12 flex flex-col items-center text-center gap-6">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Your Peace of Mind
+          </h2>
+          <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+            Through our conversion-focused strategies, we ensure that property seekers are not just visitors, but engaged prospects ready to make their next move in the real estate market
+          </p>
+          <a href="#contact" class="cta-get-started inline-flex items-center justify-center rounded-full bg-light-primary px-12 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span>Get started</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 9. What Our Pharma Partners Say (Interactive Testimonial Carousel) -->
+      <section id="work" class="reveal-section py-16 md:py-24 bg-light-surface scroll-mt-16">
+        <div class="max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center gap-10">
+          <div class="text-center flex flex-col gap-3">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              What Our Pharma Partners Say
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Driving Transformations, One Brand at a Time
+            </p>
+          </div>
+
+          <article id="testimonial-card" tabindex="0" aria-roledescription="carousel" aria-label="Partner testimonials" class="w-full rounded-lg bg-light-surface-container-lowest p-6 md:p-10 shadow-lg border border-light-surface-container-high grid grid-cols-1 md:grid-cols-12 items-center gap-8 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="md:col-span-6 relative rounded-lg overflow-hidden bg-light-surface-container group">
+              <img id="testimonial-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrAYvYY_prUrFjq6L5TCtigwASt9rTxTzytyeTu5PXXNjq71lfE-eQkAW4Exy_jfPfB-TAyKXpao4pSUDzdyTACoDyluoA0NbF2PBxilAWyx1WSYrORmk3gM42eZSieT7q-81zW1ekuOXrwrn8E-aRCfCRt8jV-zp8ChGTYi4ZGL9aboslOivxyelBB5aiU38VjMZ_MMbnAAvDbjQYczi0Jf8D4aceW_hZ0708z8llCAHomWXUSelVGyKfPyVA" alt="Tabish khan video testimonial" class="w-full h-72 md:h-80 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" loading="lazy" decoding="async">
+              <button type="button" id="testimonial-play-btn" aria-label="Play Tabish khan testimonial video" class="absolute inset-0 m-auto h-14 w-14 flex items-center justify-center rounded-full bg-light-surface/95 text-light-primary shadow-md transition-all duration-state-change hover:scale-110 hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">play_arrow</span>
+              </button>
+              <span id="testimonial-duration" class="absolute bottom-3 right-3 rounded-full bg-light-on-surface/75 px-3 py-1 font-label text-label-sm text-light-surface">01:24</span>
+            </div>
+
+            <div id="testimonial-content" class="testimonial-fade md:col-span-6 flex flex-col gap-5" aria-live="polite">
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <img id="testimonial-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrAYvYY_prUrFjq6L5TCtigwASt9rTxTzytyeTu5PXXNjq71lfE-eQkAW4Exy_jfPfB-TAyKXpao4pSUDzdyTACoDyluoA0NbF2PBxilAWyx1WSYrORmk3gM42eZSieT7q-81zW1ekuOXrwrn8E-aRCfCRt8jV-zp8ChGTYi4ZGL9aboslOivxyelBB5aiU38VjMZ_MMbnAAvDbjQYczi0Jf8D4aceW_hZ0708z8llCAHomWXUSelVGyKfPyVA" alt="Tabish khan" class="h-12 w-12 rounded-full object-cover object-top border border-light-surface-container-high" width="48" height="48" loading="lazy" decoding="async">
+                  <div>
+                    <span id="testimonial-name" class="block font-body text-title-md text-light-on-surface">Tabish khan</span>
+                    <span id="testimonial-role" class="block font-body text-body-sm text-light-outline">Marketing Director, Pharma Partner</span>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-display-lg text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">format_quote</span>
+              </div>
+              <p id="testimonial-quote" class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+                Osumare&#39;s expertise in pharma marketing is unparalleled. Their strategies helped us navigate complex regulations while driving remarkable growth.
+              </p>
+              <p id="testimonial-counter" class="font-label text-label-sm text-light-outline">Story 1 of 3</p>
+            </div>
+          </article>
+
+          <div class="flex items-center gap-5">
+            <button id="testimonial-prev" type="button" aria-label="Previous testimonial" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-light-primary bg-light-surface text-light-primary transition-all duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            </button>
+            <div id="testimonial-dots" class="flex items-center gap-2" role="tablist" aria-label="Choose testimonial">
+              <button type="button" role="tab" aria-selected="true" data-testimonial-dot="0" aria-label="Show testimonial 1 of 3" class="h-2.5 w-7 rounded-full bg-light-primary transition-all duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"></button>
+              <button type="button" role="tab" aria-selected="false" data-testimonial-dot="1" aria-label="Show testimonial 2 of 3" class="h-2.5 w-2.5 rounded-full bg-light-outline-variant hover:bg-light-primary/60 transition-all duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"></button>
+              <button type="button" role="tab" aria-selected="false" data-testimonial-dot="2" aria-label="Show testimonial 3 of 3" class="h-2.5 w-2.5 rounded-full bg-light-outline-variant hover:bg-light-primary/60 transition-all duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"></button>
+            </div>
+            <button id="testimonial-next" type="button" aria-label="Next testimonial" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-light-primary bg-light-surface text-light-primary transition-all duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Frequently Asked Questions -->
+      <section id="faq" class="reveal-section py-16 md:py-24 bg-light-surface scroll-mt-16">
+        <div class="max-w-4xl mx-auto px-6 md:px-12 flex flex-col items-center gap-12">
+          <div class="text-center flex flex-col gap-3 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Frequently Asked Questions
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Pinpoint your audience with precision, ensuring your marketing efforts reach those most likely to engage with your brand.
+            </p>
+          </div>
+
+          <div id="faq-accordion" class="w-full rounded-md bg-light-surface-container-lowest shadow-lg border border-light-surface-container-high divide-y divide-light-surface-container-high overflow-hidden">
+            <details class="faq-item group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-6 md:px-8 py-5 font-body text-title-md text-light-on-surface hover:bg-light-surface-container-low group-open:bg-light-primary group-open:text-light-on-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-light-primary">
+                <span>1. How does Osumare tailor strategies for real estate?</span>
+                <span class="material-symbols-outlined shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-body px-6 md:px-8 py-6 bg-light-surface-container-lowest">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We combine hyper-local market research, targeted buyer personas, and conversion-focused landing pages to attract qualified property inquiries and accelerate closings.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-6 md:px-8 py-5 font-body text-title-md text-light-on-surface hover:bg-light-surface-container-low group-open:bg-light-primary group-open:text-light-on-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-light-primary">
+                <span>2. What channels deliver the highest ROI for property leads?</span>
+                <span class="material-symbols-outlined shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-body px-6 md:px-8 py-6 bg-light-surface-container-lowest">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  A full-funnel mix of high-intent search PPC, local SEO, video walkthroughs, and retargeting social campaigns consistently delivers the strongest cost-per-inquiry.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item group" open>
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-6 md:px-8 py-5 font-body text-title-md text-light-on-surface hover:bg-light-surface-container-low group-open:bg-light-primary group-open:text-light-on-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-light-primary">
+                <span>3. How does Osumare measure campaign success?</span>
+                <span class="material-symbols-outlined shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-body px-6 md:px-8 py-6 bg-light-surface-container-lowest">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We believe in measurable results. Our data-driven approach means that every campaign&#39;s performance is tracked, analyzed, and refined for optimal outcomes. We provide regular reports that detail key metrics, giving you clear insights into how our strategies are driving growth for your brand.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Connect with Our Digital Marketing Experts -->
+      <section id="contact" class="reveal-section py-20 md:py-28 bg-gradient-to-r from-brand-sky/70 via-light-surface to-brand-peach/70 scroll-mt-16">
+        <div class="max-w-4xl mx-auto px-6 md:px-12 flex flex-col items-center gap-10">
+          <div class="text-center flex flex-col gap-3 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Connect with Our Digital Marketing Experts
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Reach Out for Tailored Strategies and Results-Driven Solutions. Let&#39;s Elevate Your Online Presence Together
+            </p>
+          </div>
+
+          <form id="contact-form" novalidate class="w-full rounded-lg bg-light-surface-container-lowest p-6 md:p-10 shadow-lg border border-light-surface-container-high flex flex-col gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="flex flex-col gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-name" class="font-label text-label-lg text-light-on-surface">
+                    Name <span class="text-light-error" aria-hidden="true">*</span>
+                  </label>
+                  <input id="contact-name" type="text" name="name" autocomplete="name" required placeholder="Enter your name" aria-describedby="error-name" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+                  <p id="error-name" class="hidden font-body text-label-sm text-light-error" role="alert"></p>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-phone" class="font-label text-label-lg text-light-on-surface">
+                    Phone <span class="text-light-error" aria-hidden="true">*</span>
+                  </label>
+                  <input id="contact-phone" type="tel" name="phone" inputmode="tel" autocomplete="tel" required placeholder="Enter your Number" aria-describedby="error-phone" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+                  <p id="error-phone" class="hidden font-body text-label-sm text-light-error" role="alert"></p>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-email" class="font-label text-label-lg text-light-on-surface">
+                    Email <span class="text-light-error" aria-hidden="true">*</span>
+                  </label>
+                  <input id="contact-email" type="email" name="email" inputmode="email" autocomplete="email" required placeholder="Enter your Email Address" aria-describedby="error-email" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+                  <p id="error-email" class="hidden font-body text-label-sm text-light-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-4 h-full">
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-service" class="font-label text-label-lg text-light-on-surface">Service Focus</label>
+                  <select id="contact-service" name="service" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+                    <option value="General Real Estate Strategy">General Real Estate Strategy</option>
+                    <option value="Automotive SEO">Automotive SEO</option>
+                    <option value="PPC Precision">PPC Precision</option>
+                    <option value="Social Acceleration">Social Acceleration</option>
+                    <option value="Content Excellence">Content Excellence</option>
+                    <option value="Web Design">Web Design</option>
+                    <option value="Data-Driven Insights">Data-Driven Insights</option>
+                    <option value="End-to-End Solutions">End-to-End Solutions</option>
+                    <option value="Video marketing">Video marketing</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5 flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <label for="contact-message" class="font-label text-label-lg text-light-on-surface">Message</label>
+                    <span id="message-counter" class="font-body text-label-sm text-light-outline">0 / 500</span>
+                  </div>
+                  <textarea id="contact-message" name="message" rows="5" maxlength="500" placeholder="Enter your Message." class="w-full flex-1 rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary resize-none"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-center gap-4 pt-2">
+              <button type="submit" id="contact-submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-16 py-3.5 text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container hover:shadow-md active:scale-[0.98] disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span id="contact-submit-label">Get started</span>
+              </button>
+              <div id="form-status" role="status" aria-live="polite" class="hidden w-full rounded-md border border-light-primary/30 bg-brand-sky/50 px-5 py-4 text-center">
+                <p id="form-status-text" class="font-body text-body-sm font-medium text-light-primary"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 12. Footer -->
+    <footer class="bg-light-surface pt-8 pb-10">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-8">
+        <div class="rounded-xl bg-gradient-to-br from-brand-sky to-light-surface-variant p-8 md:p-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+          <!-- Brand + Address + Contacts -->
+          <div class="md:col-span-5 flex flex-col gap-6">
+            <img src="assets/images/osumare-logo.png" alt="Osumare" width="370" height="190" class="h-12 w-auto self-start object-contain" loading="lazy" decoding="async">
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-sm">
+              The best digital marketing agency in Pune with a proven track record of consistently delivering quality service.
+            </p>
+            <div class="flex flex-col gap-2">
+              <h3 class="font-body text-title-md text-light-on-surface">Address</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs">
+                Survey No. 43, Pathare Thube Nagar, Nagar Road, Kharadi, Pune-14, Maharastra, India.
+              </p>
+            </div>
+            <div class="flex flex-col gap-3">
+              <h3 class="font-body text-title-md text-light-on-surface">Contacts</h3>
+              <a href="mailto:hello@osumare.in" class="inline-flex items-center gap-3 font-body text-body-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+                <span class="material-symbols-outlined text-light-on-surface" aria-hidden="true">mail</span>
+                <span>hello@osumare.in</span>
+              </a>
+              <a href="tel:+918459876226" class="inline-flex items-center gap-3 font-body text-body-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+                <span class="material-symbols-outlined text-light-on-surface" aria-hidden="true">call</span>
+                <span>+91 8459 8762 26</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Menu -->
+          <nav aria-label="Footer navigation" class="md:col-span-3 flex flex-col gap-4">
+            <h3 class="font-title text-title-lg text-light-on-surface">Menu</h3>
+            <ul class="flex flex-col gap-3">
+              <li><a href="#top" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Home</a></li>
+              <li><a href="#about" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">About</a></li>
+              <li><a href="#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Services</a></li>
+              <li><a href="#work" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Work</a></li>
+              <li><a href="#insights" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Blog</a></li>
+              <li><a href="#contact" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">Career</a></li>
+            </ul>
+          </nav>
+
+          <!-- Social -->
+          <div class="md:col-span-4 flex flex-col gap-4">
+            <h3 class="font-title text-title-lg text-light-on-surface">Social</h3>
+            <div class="flex flex-wrap gap-3 max-w-xs">
+              <a href="#contact" aria-label="Osumare on X" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="Osumare on Facebook" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="Osumare on YouTube" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="Osumare on Pinterest" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="Osumare on WhatsApp" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375a9.923 9.923 0 0 0 4.75 1.219h.001c5.515 0 9.968-4.453 9.968-9.969S17.546 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-.984-.328-1.688-.641-2.969-1.281-4.906-4.266-5.047-4.453-.141-.188-1.203-1.609-1.203-3.063s.766-2.172 1.031-2.469c.266-.297.578-.375.766-.375h.563c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="Osumare on Instagram" class="h-10 w-10 rounded-full bg-light-surface flex items-center justify-center text-light-on-surface shadow-sm transition-all duration-state-change hover:-translate-y-0.5 hover:text-light-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant text-center">
+          © 2023 Osumare. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 z-30 hidden h-12 w-12 items-center justify-center rounded-full bg-light-primary text-light-on-primary shadow-lg transition-all duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+  </button>
+
+  <!-- Service Deliverable Modal -->
+  <div id="service-modal" role="dialog" aria-modal="true" aria-labelledby="service-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-light-scrim/55 p-4 header-glass">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest p-6 md:p-8 shadow-xl border border-light-surface-container-high flex flex-col gap-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-sky text-light-primary">
+            <span id="service-modal-icon" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">bar_chart</span>
+          </div>
+          <div>
+            <span id="service-modal-category" class="inline-block font-label text-label-sm text-light-primary uppercase tracking-wide"></span>
+            <h3 id="service-modal-title" class="font-headline text-headline-md text-light-on-surface"></h3>
+          </div>
+        </div>
+        <button type="button" id="service-modal-close" aria-label="Close service details" class="inline-flex h-9 w-9 items-center justify-center rounded-full text-light-on-surface-variant hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <p id="service-modal-summary" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+
+      <div class="rounded-lg bg-light-surface-container-low p-4 flex flex-col gap-2">
+        <h4 class="font-label text-label-lg text-light-on-surface">Key Deliverables</h4>
+        <ul id="service-modal-deliverables" class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant"></ul>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+        <span id="service-modal-metric" class="inline-flex items-center rounded-full bg-brand-peach px-3.5 py-1 font-label text-label-sm text-light-tertiary"></span>
+        <button type="button" id="service-modal-cta" class="inline-flex items-center justify-center rounded-full bg-light-primary px-7 py-2.5 text-light-on-primary font-label text-body-sm font-semibold hover:bg-light-primary-container transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          Request Strategy
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonial Video Story Modal -->
+  <div id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-light-scrim/60 p-4 header-glass">
+    <div class="w-full max-w-xl rounded-xl bg-light-surface-container-lowest p-6 shadow-xl border border-light-surface-container-high flex flex-col gap-5">
+      <div class="flex items-center justify-between gap-4">
+        <div>
+          <span class="font-label text-label-sm text-light-primary uppercase tracking-wide">Partner Spotlight</span>
+          <h3 id="video-modal-title" class="font-headline text-title-lg text-light-on-surface"></h3>
+        </div>
+        <button type="button" id="video-modal-close" aria-label="Close testimonial player" class="inline-flex h-9 w-9 items-center justify-center rounded-full text-light-on-surface-variant hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="relative rounded-lg overflow-hidden bg-light-on-surface">
+        <img id="video-modal-poster" src="" alt="" class="w-full h-64 sm:h-72 object-cover object-top opacity-85">
+        <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/90 via-light-on-surface/25 to-transparent flex flex-col justify-end p-5 gap-3">
+          <p id="video-modal-caption" class="font-body text-body-sm text-light-surface text-pretty"></p>
+          <div class="flex items-center gap-3">
+            <button type="button" id="video-playback-toggle" aria-label="Pause playback" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-surface">
+              <span id="video-playback-icon" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">pause</span>
+            </button>
+            <div class="flex-1 h-2 rounded-full bg-light-surface/30 overflow-hidden" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="video-progressbar">
+              <div id="video-progress-fill" class="h-full w-0 bg-light-primary transition-[width] duration-150"></div>
+            </div>
+            <span id="video-time-label" class="font-label text-label-sm text-light-surface tabular-nums">00:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
